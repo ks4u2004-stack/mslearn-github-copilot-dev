@@ -1,0 +1,1517 @@
+{
+  "reportConfigHash": "7a582f96",
+  "createdAtUtc": "2026-12-05T08:12:18.2183899Z",
+  "entries": [
+    {
+      "packageName": "BenchmarkDotNet",
+      "packageVersion": "0.13.12",
+      "insightsName": "BenchmarkDotNet",
+      "insightsCurrentVersion": "0.13.12",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "BenchmarkDotNet.Annotations",
+      "packageVersion": "0.13.12",
+      "insightsName": "BenchmarkDotNet.Annotations",
+      "insightsCurrentVersion": "0.13.12",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "CommandLineParser",
+      "packageVersion": "2.9.1",
+      "insightsName": "CommandLineParser",
+      "insightsCurrentVersion": "2.9.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Gee.External.Capstone",
+      "packageVersion": "2.3.0",
+      "insightsName": "Gee.External.Capstone",
+      "insightsCurrentVersion": "2.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Iced",
+      "packageVersion": "1.17.0",
+      "insightsName": "Iced",
+      "insightsCurrentVersion": "1.17.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Bcl.AsyncInterfaces",
+      "packageVersion": "1.1.0",
+      "insightsName": "Microsoft.Bcl.AsyncInterfaces",
+      "insightsCurrentVersion": "1.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.CodeAnalysis.Analyzers",
+      "packageVersion": "3.3.3",
+      "insightsName": "Microsoft.CodeAnalysis.Analyzers",
+      "insightsCurrentVersion": "3.3.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.CodeAnalysis.Common",
+      "packageVersion": "4.1.0",
+      "insightsName": "Microsoft.CodeAnalysis.Common",
+      "insightsCurrentVersion": "4.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.CodeAnalysis.CSharp",
+      "packageVersion": "4.1.0",
+      "insightsName": "Microsoft.CodeAnalysis.CSharp",
+      "insightsCurrentVersion": "4.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Diagnostics.NETCore.Client",
+      "packageVersion": "0.2.251802",
+      "insightsName": "Microsoft.Diagnostics.NETCore.Client",
+      "insightsCurrentVersion": "0.2.251802",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Diagnostics.Runtime",
+      "packageVersion": "2.2.332302",
+      "insightsName": "Microsoft.Diagnostics.Runtime",
+      "insightsCurrentVersion": "2.2.332302",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Diagnostics.Tracing.TraceEvent",
+      "packageVersion": "3.0.2",
+      "insightsName": "Microsoft.Diagnostics.Tracing.TraceEvent",
+      "insightsCurrentVersion": "3.0.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.DotNet.PlatformAbstractions",
+      "packageVersion": "3.1.6",
+      "insightsName": "Microsoft.DotNet.PlatformAbstractions",
+      "insightsCurrentVersion": "3.1.6",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Configuration",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Configuration",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "10.0.15",
+      "insightsDescription": "NuGet package upgrade is recommended",
+      "insightsIsCompatible": true,
+      "insightsProjects": [
+        "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+        "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+        "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+        "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+        "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj"
+      ]
+    },
+    {
+      "packageName": "Microsoft.Extensions.Configuration.Abstractions",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Configuration.Abstractions",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Configuration.Binder",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Configuration.Binder",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Configuration.FileExtensions",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Configuration.FileExtensions",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Configuration.Json",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Configuration.Json",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "10.0.15",
+      "insightsDescription": "NuGet package upgrade is recommended",
+      "insightsIsCompatible": true,
+      "insightsProjects": [
+        "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+        "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj"
+      ]
+    },
+    {
+      "packageName": "Microsoft.Extensions.DependencyInjection",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.DependencyInjection",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "10.0.15",
+      "insightsDescription": "NuGet package upgrade is recommended",
+      "insightsIsCompatible": true,
+      "insightsProjects": [
+        "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+        "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj"
+      ]
+    },
+    {
+      "packageName": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.FileProviders.Abstractions",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.FileProviders.Abstractions",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.FileProviders.Physical",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.FileProviders.Physical",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.FileSystemGlobbing",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.FileSystemGlobbing",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Logging",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Logging",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "10.0.15",
+      "insightsDescription": "NuGet package upgrade is recommended",
+      "insightsIsCompatible": true,
+      "insightsProjects": [
+        "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj"
+      ]
+    },
+    {
+      "packageName": "Microsoft.Extensions.Logging.Abstractions",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Logging.Abstractions",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Logging.Configuration",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Logging.Configuration",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Logging.Console",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Logging.Console",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "10.0.15",
+      "insightsDescription": "NuGet package upgrade is recommended",
+      "insightsIsCompatible": true,
+      "insightsProjects": [
+        "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj"
+      ]
+    },
+    {
+      "packageName": "Microsoft.Extensions.Options",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Options",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Options.ConfigurationExtensions",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Options.ConfigurationExtensions",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.Primitives",
+      "packageVersion": "8.0.0",
+      "insightsName": "Microsoft.Extensions.Primitives",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.NETCore.Platforms",
+      "packageVersion": "5.0.0",
+      "insightsName": "Microsoft.NETCore.Platforms",
+      "insightsCurrentVersion": "5.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Win32.Registry",
+      "packageVersion": "5.0.0",
+      "insightsName": "Microsoft.Win32.Registry",
+      "insightsCurrentVersion": "5.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Perfolizer",
+      "packageVersion": "0.2.1",
+      "insightsName": "Perfolizer",
+      "insightsCurrentVersion": "0.2.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.CodeDom",
+      "packageVersion": "5.0.0",
+      "insightsName": "System.CodeDom",
+      "insightsCurrentVersion": "5.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Collections.Immutable",
+      "packageVersion": "5.0.0",
+      "insightsName": "System.Collections.Immutable",
+      "insightsCurrentVersion": "5.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Management",
+      "packageVersion": "5.0.0",
+      "insightsName": "System.Management",
+      "insightsCurrentVersion": "5.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Memory",
+      "packageVersion": "4.5.4",
+      "insightsName": "System.Memory",
+      "insightsCurrentVersion": "4.5.4",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Metadata",
+      "packageVersion": "5.0.0",
+      "insightsName": "System.Reflection.Metadata",
+      "insightsCurrentVersion": "5.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.CompilerServices.Unsafe",
+      "packageVersion": "5.0.0",
+      "insightsName": "System.Runtime.CompilerServices.Unsafe",
+      "insightsCurrentVersion": "5.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.AccessControl",
+      "packageVersion": "5.0.0",
+      "insightsName": "System.Security.AccessControl",
+      "insightsCurrentVersion": "5.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Principal.Windows",
+      "packageVersion": "5.0.0",
+      "insightsName": "System.Security.Principal.Windows",
+      "insightsCurrentVersion": "5.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Text.Encoding.CodePages",
+      "packageVersion": "4.5.1",
+      "insightsName": "System.Text.Encoding.CodePages",
+      "insightsCurrentVersion": "4.5.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Text.Encodings.Web",
+      "packageVersion": "8.0.0",
+      "insightsName": "System.Text.Encodings.Web",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Text.Json",
+      "packageVersion": "8.0.0",
+      "insightsName": "System.Text.Json",
+      "insightsCurrentVersion": "8.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Threading.Tasks.Extensions",
+      "packageVersion": "4.5.4",
+      "insightsName": "System.Threading.Tasks.Extensions",
+      "insightsCurrentVersion": "4.5.4",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Castle.Core",
+      "packageVersion": "5.1.1",
+      "insightsName": "Castle.Core",
+      "insightsCurrentVersion": "5.1.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "coverlet.collector",
+      "packageVersion": "6.0.0",
+      "insightsName": "coverlet.collector",
+      "insightsCurrentVersion": "6.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.CodeCoverage",
+      "packageVersion": "17.8.0",
+      "insightsName": "Microsoft.CodeCoverage",
+      "insightsCurrentVersion": "17.8.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.NET.Test.Sdk",
+      "packageVersion": "17.8.0",
+      "insightsName": "Microsoft.NET.Test.Sdk",
+      "insightsCurrentVersion": "17.8.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.NETCore.Targets",
+      "packageVersion": "1.1.0",
+      "insightsName": "Microsoft.NETCore.Targets",
+      "insightsCurrentVersion": "1.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.TestPlatform.ObjectModel",
+      "packageVersion": "17.8.0",
+      "insightsName": "Microsoft.TestPlatform.ObjectModel",
+      "insightsCurrentVersion": "17.8.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.TestPlatform.TestHost",
+      "packageVersion": "17.8.0",
+      "insightsName": "Microsoft.TestPlatform.TestHost",
+      "insightsCurrentVersion": "17.8.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Win32.Primitives",
+      "packageVersion": "4.3.0",
+      "insightsName": "Microsoft.Win32.Primitives",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Moq",
+      "packageVersion": "4.20.69",
+      "insightsName": "Moq",
+      "insightsCurrentVersion": "4.20.69",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "NETStandard.Library",
+      "packageVersion": "1.6.1",
+      "insightsName": "NETStandard.Library",
+      "insightsCurrentVersion": "1.6.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Newtonsoft.Json",
+      "packageVersion": "13.0.1",
+      "insightsName": "Newtonsoft.Json",
+      "insightsCurrentVersion": "13.0.1",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "NuGet.Frameworks",
+      "packageVersion": "6.5.0",
+      "insightsName": "NuGet.Frameworks",
+      "insightsCurrentVersion": "6.5.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.native.System",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.native.System",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.native.System.IO.Compression",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.native.System.IO.Compression",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.native.System.Net.Http",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.native.System.Net.Http",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.native.System.Security.Cryptography.Apple",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.native.System.Security.Cryptography.Apple",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.AppContext",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.AppContext",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Buffers",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Buffers",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Collections",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Collections",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Collections.Concurrent",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Collections.Concurrent",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Console",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Console",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Diagnostics.Debug",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Diagnostics.Debug",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Diagnostics.DiagnosticSource",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Diagnostics.DiagnosticSource",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Diagnostics.EventLog",
+      "packageVersion": "6.0.0",
+      "insightsName": "System.Diagnostics.EventLog",
+      "insightsCurrentVersion": "6.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Diagnostics.Tools",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Diagnostics.Tools",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Diagnostics.Tracing",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Diagnostics.Tracing",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Globalization",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Globalization",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Globalization.Calendars",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Globalization.Calendars",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Globalization.Extensions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Globalization.Extensions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.IO",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO.Compression",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.IO.Compression",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO.Compression.ZipFile",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.IO.Compression.ZipFile",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO.FileSystem",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.IO.FileSystem",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.IO.FileSystem.Primitives",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.IO.FileSystem.Primitives",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Linq",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Linq",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Linq.Expressions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Linq.Expressions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Net.Http",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Net.Http",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Net.Primitives",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Net.Primitives",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Net.Sockets",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Net.Sockets",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.ObjectModel",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.ObjectModel",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Emit",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection.Emit",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Emit.ILGeneration",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection.Emit.ILGeneration",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Emit.Lightweight",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection.Emit.Lightweight",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Extensions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection.Extensions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Primitives",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection.Primitives",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.TypeExtensions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Reflection.TypeExtensions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Resources.ResourceManager",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Resources.ResourceManager",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.Extensions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime.Extensions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.Handles",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime.Handles",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.InteropServices",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime.InteropServices",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.InteropServices.RuntimeInformation",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime.InteropServices.RuntimeInformation",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Runtime.Numerics",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Runtime.Numerics",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.Algorithms",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.Algorithms",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.Cng",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.Cng",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.Csp",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.Csp",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.Encoding",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.Encoding",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.OpenSsl",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.OpenSsl",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.Primitives",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.Primitives",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Security.Cryptography.X509Certificates",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Security.Cryptography.X509Certificates",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Text.Encoding",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Text.Encoding",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Text.Encoding.Extensions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Text.Encoding.Extensions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Text.RegularExpressions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Text.RegularExpressions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Threading",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Threading",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Threading.Tasks",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Threading.Tasks",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Threading.Timer",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Threading.Timer",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Xml.ReaderWriter",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Xml.ReaderWriter",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Xml.XDocument",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Xml.XDocument",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit",
+      "packageVersion": "2.4.2",
+      "insightsName": "xunit",
+      "insightsCurrentVersion": "2.4.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "NuGet package is deprecated",
+      "insightsIsCompatible": false,
+      "insightsProjects": [
+        "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore.Tests\\ContosoOnlineStore.Tests.csproj"
+      ]
+    },
+    {
+      "packageName": "xunit.abstractions",
+      "packageVersion": "2.0.3",
+      "insightsName": "xunit.abstractions",
+      "insightsCurrentVersion": "2.0.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit.analyzers",
+      "packageVersion": "1.0.0",
+      "insightsName": "xunit.analyzers",
+      "insightsCurrentVersion": "1.0.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit.assert",
+      "packageVersion": "2.4.2",
+      "insightsName": "xunit.assert",
+      "insightsCurrentVersion": "2.4.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit.core",
+      "packageVersion": "2.4.2",
+      "insightsName": "xunit.core",
+      "insightsCurrentVersion": "2.4.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit.extensibility.core",
+      "packageVersion": "2.4.2",
+      "insightsName": "xunit.extensibility.core",
+      "insightsCurrentVersion": "2.4.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit.extensibility.execution",
+      "packageVersion": "2.4.2",
+      "insightsName": "xunit.extensibility.execution",
+      "insightsCurrentVersion": "2.4.2",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit.runner.visualstudio",
+      "packageVersion": "2.4.5",
+      "insightsName": "xunit.runner.visualstudio",
+      "insightsCurrentVersion": "2.4.5",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "packageVersion": "8.0.1",
+      "insightsName": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "insightsCurrentVersion": "8.0.1",
+      "insightsNewVersion": "10.0.15",
+      "insightsDescription": "NuGet package upgrade is recommended",
+      "insightsIsCompatible": true,
+      "insightsProjects": [
+        "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj"
+      ]
+    },
+    {
+      "packageName": "System.Text.Json",
+      "packageVersion": "8.0.4",
+      "insightsName": "System.Text.Json",
+      "insightsCurrentVersion": "8.0.4",
+      "insightsNewVersion": "10.0.15",
+      "insightsDescription": "NuGet package upgrade is recommended",
+      "insightsIsCompatible": true,
+      "insightsProjects": [
+        "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+        "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj"
+      ]
+    },
+    {
+      "packageName": "Microsoft.NETCore.Platforms",
+      "packageVersion": "1.1.0",
+      "insightsName": "Microsoft.NETCore.Platforms",
+      "insightsCurrentVersion": "1.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "NSubstitute",
+      "packageVersion": "5.1.0",
+      "insightsName": "NSubstitute",
+      "insightsCurrentVersion": "5.1.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Reflection.Metadata",
+      "packageVersion": "1.6.0",
+      "insightsName": "System.Reflection.Metadata",
+      "insightsCurrentVersion": "1.6.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "System.Threading.Tasks.Extensions",
+      "packageVersion": "4.3.0",
+      "insightsName": "System.Threading.Tasks.Extensions",
+      "insightsCurrentVersion": "4.3.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit",
+      "packageVersion": "2.5.3",
+      "insightsName": "xunit",
+      "insightsCurrentVersion": "2.5.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "NuGet package is deprecated",
+      "insightsIsCompatible": false,
+      "insightsProjects": [
+        "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+        "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+        "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+        "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj"
+      ]
+    },
+    {
+      "packageName": "xunit.analyzers",
+      "packageVersion": "1.4.0",
+      "insightsName": "xunit.analyzers",
+      "insightsCurrentVersion": "1.4.0",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit.assert",
+      "packageVersion": "2.5.3",
+      "insightsName": "xunit.assert",
+      "insightsCurrentVersion": "2.5.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit.core",
+      "packageVersion": "2.5.3",
+      "insightsName": "xunit.core",
+      "insightsCurrentVersion": "2.5.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit.extensibility.core",
+      "packageVersion": "2.5.3",
+      "insightsName": "xunit.extensibility.core",
+      "insightsCurrentVersion": "2.5.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit.extensibility.execution",
+      "packageVersion": "2.5.3",
+      "insightsName": "xunit.extensibility.execution",
+      "insightsCurrentVersion": "2.5.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    },
+    {
+      "packageName": "xunit.runner.visualstudio",
+      "packageVersion": "2.5.3",
+      "insightsName": "xunit.runner.visualstudio",
+      "insightsCurrentVersion": "2.5.3",
+      "insightsNewVersion": "",
+      "insightsDescription": "",
+      "insightsIsCompatible": true,
+      "insightsProjects": []
+    }
+  ]
+}

@@ -1,0 +1,2202 @@
+{
+  "assessmentRevision": "f5eca68c-5c08-406b-a586-c5c3fc1b3194",
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-12-05T08:11:44.673589Z",
+  "analysisEndTime": "2026-12-05T08:12:07.1004435Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 26,
+      "issues": 4,
+      "incidents": 60,
+      "effort": 60
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 26,
+        "Optional": 7,
+        "Potential": 27,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 34,
+        "Project": 26
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 6,
+      "properties": {
+        "appName": "ContosoOnlineStore",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 12,
+        "numberOfCodeFiles": 12,
+        "linesTotal": 1907,
+        "linesOfCode": 1907,
+        "totalApiScanned": 649,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "3cde549b-5deb-4a1f-b1ed-b31f328d6821",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+            "snippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "label": "Microsoft.Extensions.Configuration 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "4b3136fc-baac-415c-b8ee-393decf71847",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+            "snippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+            "label": "Microsoft.Extensions.Configuration.Json 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration.Json",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "c916e383-8089-4275-ada2-95838eebd220",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+              "protected": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+            "snippet": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+            "label": "Microsoft.Extensions.DependencyInjection 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.DependencyInjection",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "9fadb473-ef1a-4313-bdbd-28024471e84e",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Logging, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging, and replace with new package Microsoft.Extensions.Logging 10.0.15",
+              "protected": "Microsoft.Extensions.Logging, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging, and replace with new package Microsoft.Extensions.Logging 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+            "snippet": "Microsoft.Extensions.Logging, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging, and replace with new package Microsoft.Extensions.Logging 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Logging, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging, and replace with new package Microsoft.Extensions.Logging 10.0.15",
+            "label": "Microsoft.Extensions.Logging 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Logging",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "8a3c52d0-b994-426e-a9d6-e318e3047a63",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Logging.Console, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Console, and replace with new package Microsoft.Extensions.Logging.Console 10.0.15",
+              "protected": "Microsoft.Extensions.Logging.Console, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Console, and replace with new package Microsoft.Extensions.Logging.Console 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+            "snippet": "Microsoft.Extensions.Logging.Console, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Console, and replace with new package Microsoft.Extensions.Logging.Console 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Logging.Console, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Console, and replace with new package Microsoft.Extensions.Logging.Console 10.0.15",
+            "label": "Microsoft.Extensions.Logging.Console 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Logging.Console",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "8c5cd804-9a08-4cfb-a456-81e6e5b35fa9",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore\\ContosoOnlineStore.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore.Tests\\ContosoOnlineStore.Tests.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "ContosoOnlineStore.Tests",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": true,
+        "numberOfFiles": 4,
+        "numberOfCodeFiles": 2,
+        "linesTotal": 1970,
+        "linesOfCode": 195,
+        "totalApiScanned": 208,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "005a6c00-bcd3-43d9-85a0-4d33f746bd7f",
+          "ruleId": "NuGet.0005",
+          "projectPath": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore.Tests\\ContosoOnlineStore.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "xunit, 2.4.2\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+              "protected": "xunit, 2.4.2\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3"
+            },
+            "kind": "File",
+            "path": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore.Tests\\ContosoOnlineStore.Tests.csproj",
+            "snippet": "xunit, 2.4.2\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "protectedSnippet": "xunit, 2.4.2\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "label": "xunit 2.4.2",
+            "properties": {
+              "PackageId": "xunit",
+              "PackageVersion": "2.4.2",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "3331a912-3702-42e3-9f44-31fef80eccb3",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore.Tests\\ContosoOnlineStore.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\10-implement-performance-profiling\\ContosoOnlineStore.Tests\\ContosoOnlineStore.Tests.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\10-implement-performance-profiling\\DataAnalyzerReporter\\DataAnalyzerReporter.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "DataAnalyzerReporter",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 4,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 104,
+        "linesOfCode": 104,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "d218ddd9-a274-412b-95d1-49a717e782f4",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\10-implement-performance-profiling\\DataAnalyzerReporter\\DataAnalyzerReporter.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\10-implement-performance-profiling\\DataAnalyzerReporter\\DataAnalyzerReporter.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\08-refactor-large-functions\\ECommerceOrderProcessing\\src\\ECommerce.ApplicationCore\\ECommerce.ApplicationCore.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "ECommerce.ApplicationCore",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 14,
+        "numberOfCodeFiles": 14,
+        "linesTotal": 526,
+        "linesOfCode": 526,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "f4cdcdf2-50b8-4533-835e-01c1625c15f7",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\08-refactor-large-functions\\ECommerceOrderProcessing\\src\\ECommerce.ApplicationCore\\ECommerce.ApplicationCore.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\08-refactor-large-functions\\ECommerceOrderProcessing\\src\\ECommerce.ApplicationCore\\ECommerce.ApplicationCore.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\08-refactor-large-functions\\ECommerceOrderProcessing\\src\\ECommerce.Console\\ECommerce.Console.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "ECommerce.Console",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 1,
+        "numberOfCodeFiles": 1,
+        "linesTotal": 109,
+        "linesOfCode": 109,
+        "totalApiScanned": 5,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "4955c2fd-c401-4a1e-baf6-6c85835fb52f",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\08-refactor-large-functions\\ECommerceOrderProcessing\\src\\ECommerce.Console\\ECommerce.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\08-refactor-large-functions\\ECommerceOrderProcessing\\src\\ECommerce.Console\\ECommerce.Console.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\08-refactor-large-functions\\ECommerceOrderProcessing\\src\\ECommerce.Infrastructure\\ECommerce.Infrastructure.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "ECommerce.Infrastructure",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 3,
+        "numberOfCodeFiles": 3,
+        "linesTotal": 498,
+        "linesOfCode": 498,
+        "totalApiScanned": 108,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "d1eb7a6e-b88d-4a4e-801c-7df6b3711d14",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\08-refactor-large-functions\\ECommerceOrderProcessing\\src\\ECommerce.Infrastructure\\ECommerce.Infrastructure.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\08-refactor-large-functions\\ECommerceOrderProcessing\\src\\ECommerce.Infrastructure\\ECommerce.Infrastructure.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\07-consolidate-duplicate-code\\ECommerceOrderAndReturn\\ECommerceOrderAndReturn.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "ECommerceOrderAndReturn",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 10,
+        "numberOfCodeFiles": 10,
+        "linesTotal": 920,
+        "linesOfCode": 920,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "9d234b3b-c7f3-48a7-9737-cfbd914e6a49",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\07-consolidate-duplicate-code\\ECommerceOrderAndReturn\\ECommerceOrderAndReturn.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\07-consolidate-duplicate-code\\ECommerceOrderAndReturn\\ECommerceOrderAndReturn.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\09-simplify-complex-conditionals\\ECommercePricingEngine\\ECommercePricingEngine.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "ECommercePricingEngine",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 2,
+        "numberOfCodeFiles": 2,
+        "linesTotal": 814,
+        "linesOfCode": 814,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "6b3891f8-4ecd-4396-b1ba-8c4a432fd532",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\09-simplify-complex-conditionals\\ECommercePricingEngine\\ECommercePricingEngine.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\09-simplify-complex-conditionals\\ECommercePricingEngine\\ECommercePricingEngine.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "Library.ApplicationCore",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 15,
+        "numberOfCodeFiles": 15,
+        "linesTotal": 280,
+        "linesOfCode": 280,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "f3874ea8-ea5e-414a-a66a-92a3eca4a5e7",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "Library.ApplicationCore",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 15,
+        "numberOfCodeFiles": 15,
+        "linesTotal": 280,
+        "linesOfCode": 280,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "c20fa725-008c-40d6-a924-b43f08f88d80",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "Library.ApplicationCore",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 15,
+        "numberOfCodeFiles": 15,
+        "linesTotal": 280,
+        "linesOfCode": 280,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "59b15290-e2f2-49c5-9b49-e59b694c6f9a",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "Library.ApplicationCore",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 15,
+        "numberOfCodeFiles": 15,
+        "linesTotal": 280,
+        "linesOfCode": 280,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "bc703fdf-141e-4fb1-a5f3-c71415e60c51",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 5,
+      "properties": {
+        "appName": "Library.Console",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 9,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 1443,
+        "linesOfCode": 323,
+        "totalApiScanned": 13,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "c881f45d-c230-4fbb-8b2b-b7e7fcfa1a6b",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "label": "Microsoft.Extensions.Configuration 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "fec18bec-8f7f-4454-a0cd-847e9dc55088",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+            "label": "Microsoft.Extensions.Configuration.Json 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration.Json",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "81494be1-6c86-48c6-af7c-220dc8e5b7ab",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+              "protected": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+            "label": "Microsoft.Extensions.DependencyInjection 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.DependencyInjection",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "2279c4c6-e952-4379-8136-934ef59783bd",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+              "protected": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+            "label": "Microsoft.Extensions.DependencyInjection.Abstractions 8.0.1",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "PackageVersion": "8.0.1",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "b838f1bb-ea81-4413-9e65-cbdc9a5f90ca",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+      "startingProject": true,
+      "issues": 3,
+      "storyPoints": 7,
+      "properties": {
+        "appName": "Library.Console",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 9,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 1443,
+        "linesOfCode": 323,
+        "totalApiScanned": 13,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "6320bd5a-569c-4286-9100-d64300711fa5",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "label": "Microsoft.Extensions.Configuration 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "fc1d1e88-8f41-4b3b-9316-efc4606ebf4d",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+            "label": "Microsoft.Extensions.Configuration.Json 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration.Json",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "98e2d8c3-4288-44a2-81da-5882a2787d08",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+              "protected": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+            "label": "Microsoft.Extensions.DependencyInjection 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.DependencyInjection",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "da6d587a-e5dd-4a4d-9f03-54b13bb43951",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+              "protected": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+            "label": "Microsoft.Extensions.DependencyInjection.Abstractions 8.0.1",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "PackageVersion": "8.0.1",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "e0a9fca6-6d7a-403f-9f21-198db1366cc8",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.15",
+              "protected": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.15",
+            "protectedSnippet": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.15",
+            "label": "System.Text.Json 8.0.4",
+            "properties": {
+              "PackageId": "System.Text.Json",
+              "PackageVersion": "8.0.4",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "322d18f2-768e-4513-9d90-6e9fd55d39a5",
+          "ruleId": "NuGet.0004",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nSystem.Text.Json, 11.0.0",
+              "protected": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nSystem.Text.Json, 11.0.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nSystem.Text.Json, 11.0.0",
+            "protectedSnippet": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nSystem.Text.Json, 11.0.0",
+            "label": "System.Text.Json 8.0.4",
+            "properties": {
+              "PackageId": "System.Text.Json",
+              "PackageVersion": "8.0.4",
+              "PackageNewVersion": "11.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "55ddded9-5a31-4390-9508-a45bd3d89ab0",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 5,
+      "properties": {
+        "appName": "Library.Console",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 9,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 1496,
+        "linesOfCode": 376,
+        "totalApiScanned": 16,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "1d2245b0-dc26-4c3d-a9b9-9c5f5c853029",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "label": "Microsoft.Extensions.Configuration 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "f5994ecb-293f-4d56-9c1c-80ae4ba955da",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+            "label": "Microsoft.Extensions.Configuration.Json 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration.Json",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "30dc7d5c-fd8d-4f8b-9ccb-09aaf4d6d91d",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+              "protected": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+            "label": "Microsoft.Extensions.DependencyInjection 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.DependencyInjection",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "9a96b9b6-bdce-484d-94d0-fb964e6f2751",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+              "protected": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+            "label": "Microsoft.Extensions.DependencyInjection.Abstractions 8.0.1",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "PackageVersion": "8.0.1",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "2ee71687-e13f-4d54-b013-83721bd740b6",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+      "startingProject": true,
+      "issues": 3,
+      "storyPoints": 7,
+      "properties": {
+        "appName": "Library.Console",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 9,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 1496,
+        "linesOfCode": 376,
+        "totalApiScanned": 16,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "4f1cef37-c46a-4c2f-9527-e0e24ad77b56",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "label": "Microsoft.Extensions.Configuration 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "59e09246-dff5-4d2e-acc1-528bf859272d",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 10.0.15",
+            "label": "Microsoft.Extensions.Configuration.Json 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration.Json",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "85c63d83-3525-4367-909f-147abd441369",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+              "protected": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.DependencyInjection, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.15",
+            "label": "Microsoft.Extensions.DependencyInjection 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.DependencyInjection",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "f977531c-5fc6-4744-a7d5-3b85885217c9",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+              "protected": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.DependencyInjection.Abstractions, 8.0.1\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.15",
+            "label": "Microsoft.Extensions.DependencyInjection.Abstractions 8.0.1",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "PackageVersion": "8.0.1",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "eb18a097-64fe-4f48-a7c2-300b1c950a5d",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.15",
+              "protected": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.15",
+            "protectedSnippet": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.15",
+            "label": "System.Text.Json 8.0.4",
+            "properties": {
+              "PackageId": "System.Text.Json",
+              "PackageVersion": "8.0.4",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "cde937c1-018f-479d-a837-e55785022646",
+          "ruleId": "NuGet.0004",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nSystem.Text.Json, 11.0.0",
+              "protected": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nSystem.Text.Json, 11.0.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nSystem.Text.Json, 11.0.0",
+            "protectedSnippet": "System.Text.Json, 8.0.4\n\nRecommendation:\n\nSystem.Text.Json, 11.0.0",
+            "label": "System.Text.Json 8.0.4",
+            "properties": {
+              "PackageId": "System.Text.Json",
+              "PackageVersion": "8.0.4",
+              "PackageNewVersion": "11.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "76c5a796-4a6f-41ec-b09a-9aa56ccbd121",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "Library.Infrastructure",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 3,
+        "numberOfCodeFiles": 3,
+        "linesTotal": 340,
+        "linesOfCode": 340,
+        "totalApiScanned": 72,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "66e8d0e0-4e58-4f90-9a5f-12fce1167cc2",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+            "snippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "label": "Microsoft.Extensions.Configuration 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "1f2f6c07-ec9c-4f41-8f3c-dc6c66611dec",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "Library.Infrastructure",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 3,
+        "numberOfCodeFiles": 3,
+        "linesTotal": 340,
+        "linesOfCode": 340,
+        "totalApiScanned": 72,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "530633b4-d8fa-45c4-b045-7a29002be998",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+            "snippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "label": "Microsoft.Extensions.Configuration 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "3b8d283a-705e-488f-b1b1-bc0c31434e81",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "Library.Infrastructure",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 3,
+        "numberOfCodeFiles": 3,
+        "linesTotal": 340,
+        "linesOfCode": 340,
+        "totalApiScanned": 72,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "64829f7c-7eb1-44b4-94c9-8fe28ebfcb91",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+            "snippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "label": "Microsoft.Extensions.Configuration 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "b1839338-c7fb-4347-a258-d64e65ddfca3",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "Library.Infrastructure",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 3,
+        "numberOfCodeFiles": 3,
+        "linesTotal": 340,
+        "linesOfCode": 340,
+        "totalApiScanned": 72,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "78de56f4-320a-4d4e-8a45-3cb0eea49324",
+          "ruleId": "NuGet.0002",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+              "protected": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+            "snippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "protectedSnippet": "Microsoft.Extensions.Configuration, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.15",
+            "label": "Microsoft.Extensions.Configuration 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "cdefb9e2-6bb1-4c15-948c-3b33af34222b",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\09-simplify-complex-conditionals\\LoanApprovalWorkflow\\LoanApprovalWorkflow.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "LoanApprovalWorkflow",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 2,
+        "numberOfCodeFiles": 2,
+        "linesTotal": 788,
+        "linesOfCode": 788,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "f6b02d11-fc10-4c48-8bc4-d47b8d62972e",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\09-simplify-complex-conditionals\\LoanApprovalWorkflow\\LoanApprovalWorkflow.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\09-simplify-complex-conditionals\\LoanApprovalWorkflow\\LoanApprovalWorkflow.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\08-refactor-large-functions\\ServerLogAnalysisUtility\\ServerLogAnalysisUtility.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "ServerLogAnalysisUtility",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 1,
+        "numberOfCodeFiles": 1,
+        "linesTotal": 124,
+        "linesOfCode": 124,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "f9f6fe77-36d7-4adb-8a56-828f17e29ece",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\08-refactor-large-functions\\ServerLogAnalysisUtility\\ServerLogAnalysisUtility.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\08-refactor-large-functions\\ServerLogAnalysisUtility\\ServerLogAnalysisUtility.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "UnitTests",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": true,
+        "numberOfFiles": 7,
+        "numberOfCodeFiles": 5,
+        "linesTotal": 2201,
+        "linesOfCode": 426,
+        "totalApiScanned": 197,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "499a3795-cf32-427b-bc75-f835f305789d",
+          "ruleId": "NuGet.0005",
+          "projectPath": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+              "protected": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3"
+            },
+            "kind": "File",
+            "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+            "snippet": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "protectedSnippet": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "label": "xunit 2.5.3",
+            "properties": {
+              "PackageId": "xunit",
+              "PackageVersion": "2.5.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "973cf350-d0f4-41a4-8abb-dc22006c80f4",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\02-analyze-document-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "UnitTests",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": true,
+        "numberOfFiles": 7,
+        "numberOfCodeFiles": 5,
+        "linesTotal": 2201,
+        "linesOfCode": 426,
+        "totalApiScanned": 197,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "b8ad96c8-4cef-4f45-9186-eaccb49e6157",
+          "ruleId": "NuGet.0005",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+              "protected": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+            "snippet": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "protectedSnippet": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "label": "xunit 2.5.3",
+            "properties": {
+              "PackageId": "xunit",
+              "PackageVersion": "2.5.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "654cd39d-216a-4a12-b98a-ef91513b3b0d",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\03-develop-code-features\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "UnitTests",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": true,
+        "numberOfFiles": 8,
+        "numberOfCodeFiles": 6,
+        "linesTotal": 2274,
+        "linesOfCode": 499,
+        "totalApiScanned": 222,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "675cf99e-49f0-436e-ba05-160c4de6a7c0",
+          "ruleId": "NuGet.0005",
+          "projectPath": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+              "protected": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3"
+            },
+            "kind": "File",
+            "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+            "snippet": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "protectedSnippet": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "label": "xunit 2.5.3",
+            "properties": {
+              "PackageId": "xunit",
+              "PackageVersion": "2.5.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "0f781eb0-660a-4214-9238-cb7c90d3aacb",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\04-develop-unit-tests-xunit\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "UnitTests",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": true,
+        "numberOfFiles": 8,
+        "numberOfCodeFiles": 6,
+        "linesTotal": 2273,
+        "linesOfCode": 498,
+        "totalApiScanned": 222,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "80c3e89f-0a1d-47a2-afbf-d6550932ffa1",
+          "ruleId": "NuGet.0005",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+              "protected": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+            "snippet": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "protectedSnippet": "xunit, 2.5.3\n\nRecommendation:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "label": "xunit 2.5.3",
+            "properties": {
+              "PackageId": "xunit",
+              "PackageVersion": "2.5.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "245c3b9a-1eea-4ec1-9a46-2af21257db3e",
+          "ruleId": "Project.0002",
+          "projectPath": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net9.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "LabFiles\\05-refactor-improve-existing-code\\AccelerateDevGHCopilot\\tests\\UnitTests\\UnitTests.csproj",
+            "snippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net9.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "NuGet package upgrade is recommended for selected target framework.\n\nStandard .NET packages are recommended to have versions matching version of .NET that project targets.\n\nSome other packages also are known to work better for selected target frameworks.",
+      "label": "NuGet package upgrade is recommended",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0005": {
+      "id": "NuGet.0005",
+      "isFeature": false,
+      "description": "NuGet package is deprecated.\n\nGo to its documentation and if there is a guidance for replacement of functionality provided by this package.",
+      "label": "NuGet package is deprecated",
+      "severity": "Optional",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262531",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0004": {
+      "id": "NuGet.0004",
+      "isFeature": false,
+      "description": "NuGet package contains security vulnerabilities.\n\nPackage needs to be upgraded to a newer version that addresses known security vulnerabilities.",
+      "label": "NuGet package contains security vulnerability",
+      "severity": "Optional",
+      "effort": 1
+    }
+  }
+}
